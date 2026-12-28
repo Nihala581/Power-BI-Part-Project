@@ -73,4 +73,4 @@ This project analyzes US candy sales using Microsoft Power BI. The interactive d
 This project demonstrates how Power BI can turn sales data into an interactive dashboard for monitoring business performance and supporting data-driven decisions.
 
 ## 👨‍💻 Author
-Your Name
+Fathima Nihala KV
